@@ -1,6 +1,7 @@
 import os
 
 # Sauvage at Home: One DIY Recipe — 736 chars.
+# Comment-only revision: recipe text and output unchanged.
 # Inspired-by formula: bergamot top; Sichuan pepper, lavender and
 # star anise heart; ambroxan and vanilla base. Concentrate macerates
 # 31 days, then dilutes to a 12% eau de parfum.
